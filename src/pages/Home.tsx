@@ -215,7 +215,7 @@ export default function Home() {
               <h3 className="text-2xl font-black mb-2 text-brand-blue uppercase">PLANO MENSAL</h3>
               <div className="flex items-baseline gap-1">
                 <span className="text-sm font-bold text-white">R$</span>
-                <span className="text-6xl font-black text-white">165</span>
+                <span className="text-6xl font-black text-white">176</span>
                 <span className="text-xl font-bold text-white">,00</span>
                 <span className="text-slate-500 text-sm ml-2">/mês</span>
               </div>
@@ -276,7 +276,7 @@ export default function Home() {
               <h3 className="text-2xl font-black mb-2 text-brand-blue uppercase">PLANO RECORRENTE</h3>
               <div className="flex items-baseline gap-1">
                 <span className="text-sm font-bold text-white">R$</span>
-                <span className="text-6xl font-black text-white">129</span>
+                <span className="text-6xl font-black text-white">139</span>
                 <span className="text-xl font-bold text-white">,00</span>
                 <span className="text-slate-500 text-sm ml-2">/mês</span>
               </div>
